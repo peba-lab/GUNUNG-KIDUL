@@ -1,0 +1,57 @@
+{
+  "KEYFRAMES": {
+    "camera": {
+      "groups": []
+    },
+    "layers": {
+      "fp:326c3bbb": {
+        "enabled": true,
+        "groups": []
+      },
+      "gunungkidul_Batas_Kecamatan_shp_2415ec34_3376_4f6c_a43b_06b735285f2b": {
+        "enabled": true,
+        "groups": []
+      },
+      "gunungkidul_Jaringan_Jalan_shp_50d8f53d_2603_4f09_89f9_2de90d87da91": {
+        "enabled": true,
+        "groups": []
+      },
+      "gunungkidul_Lokasi_Wisata_shp_a66b881f_0d85_4247_bf86_9b8f46620dda": {
+        "enabled": true,
+        "groups": []
+      }
+    },
+    "repeat": false
+  },
+  "LAYERS": [
+    {
+      "geomType": 1,
+      "layerId": "gunungkidul_Lokasi_Wisata_shp_a66b881f_0d85_4247_bf86_9b8f46620dda",
+      "name": "Lokasi Wisata",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 2,
+      "layerId": "gunungkidul_Jaringan_Jalan_shp_50d8f53d_2603_4f09_89f9_2de90d87da91",
+      "name": "Jaringan Jalan",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 3,
+      "layerId": "gunungkidul_Batas_Kecamatan_shp_2415ec34_3376_4f6c_a43b_06b735285f2b",
+      "name": "Batas Kecamatan",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "fp:326c3bbb",
+      "name": "Flat Plane",
+      "properties": {},
+      "visible": false
+    }
+  ],
+  "Version": 20800
+}
